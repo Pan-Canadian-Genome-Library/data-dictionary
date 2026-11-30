@@ -50,8 +50,8 @@ def experiment_submitter_id_to_pcgl_ids(analysis,clinical_url,category,token,stu
             }
         ],
     }
-    print(url)
-    print(payload)
+    #print(url)
+    #print(payload)
     try:
         response = requests.post(url, headers=headers, json=payload)
         pcgl_ids=[]
@@ -68,7 +68,7 @@ def experiment_submitter_id_to_pcgl_ids(analysis,clinical_url,category,token,stu
             return(False,updated_record,"Experiment records length does not match returned PCGL Id for record %s" % (updated_record['analysisId']))
         else:
 
-            updated_record['pcgl_experiment_id']=pcgl_ids
+            updated_record['pcgl_experiment_ids']=pcgl_ids
             return(True,updated_record,None)
     except:   
             return(False,updated_record,"Unable to fetch PCGL ids for record %s" % (updated_record['analysisId']))
