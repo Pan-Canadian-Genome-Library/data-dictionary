@@ -57,7 +57,7 @@ def experiment_submitter_id_to_pcgl_ids(analysis,clinical_url,category,token,stu
         pcgl_ids=[]
         print(response.status_code)
         if response.status_code!=200:
-            return(False,updated_record,"Unable to fetch PCGL ids for record %s : %s" % (updated_record['analysisId']),response.status_code)
+            return(False,updated_record,"Unable to fetch PCGL ids for record %s : %s" % (updated_record['analysisId'],response.status_code))
         
         for record in response.json()['records']:
             pcgl_ids.append(
