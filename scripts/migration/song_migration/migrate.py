@@ -67,7 +67,8 @@ version_to_version = {
   },
   "2.0to2.1" : {
     "studies" : {
-        "PCGLST0003":4
+        "PCGLST0001":2,
+        "PCGLST0002":1
     },
     "analysisTypes" : {
       ###Prod values
