@@ -71,9 +71,9 @@ version_to_version = {
     },
     "analysisTypes" : {
       ###Prod values
-      "variantCall" : {"old":4.0, "new": 4.1},
-      "sequenceExperiment" : {"old":4.0, "new": 4.1},
-      "sequenceAlignment" : {"old":4.0, "new": 4.1}
+      "variantCall" : {"old":4.0, "new": 5.0},
+      "sequenceExperiment" : {"old":3.0, "new": 4.0},
+      "sequenceAlignment" : {"old":3.0, "new": 4.0}
       ###Dev
       #"variantCall" : {"old":2.0, "new": 4.0},
       #"sequenceExperiment" : {"old":1.0, "new": 2.0}, #78
