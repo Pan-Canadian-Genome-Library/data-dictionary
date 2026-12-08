@@ -4,7 +4,7 @@ description: The PCGL Data Dictionary specifies the standardized data elements, 
   health and genomic data submitted to the Pan-Canadian Genome Library.
 in_language: '[''en'']'
 id: https://example.com/PCGL.yaml
-version: 2.0.0.0
+version: 2.1.0.0
 imports:
 - linkml:types
 prefixes:
@@ -77,1024 +77,1125 @@ enums:
         text: Missing - Not provided
       Missing - Restricted access:
         text: Missing - Restricted access
-      Abenaki:
-        text: Abenaki
-      Ahousaht:
-        text: Ahousaht
-      Algonquin:
-        text: Algonquin
-      Anishinaabe:
-        text: Anishinaabe
-      Apache:
-        text: Apache
-      Assiniboine:
-        text: Assiniboine
-      Atikamekw:
-        text: Atikamekw
-      Beaver (Dunne-za):
-        text: Beaver (Dunne-za)
-      Blackfoot:
-        text: Blackfoot
-      Blood (Kainai):
-        text: Blood (Kainai)
-      Carrier (Dakelh):
-        text: Carrier (Dakelh)
-      Cayuga:
-        text: Cayuga
-      Chemainus (Stzuminus):
-        text: Chemainus (Stzuminus)
-      Cherokee:
-        text: Cherokee
-      Cheyenne:
-        text: Cheyenne
-      Chilcotin (Tsilhqotin):
-        text: Chilcotin (Tsilhqotin)
-      Chipewyan (Denesuline):
-        text: Chipewyan (Denesuline)
-      Choctaw:
-        text: Choctaw
-      Coast Salish:
-        text: Coast Salish
-      Cowichan:
-        text: Cowichan
-      Cree:
-        text: Cree
-      Crow:
-        text: Crow
-      Dakota:
-        text: Dakota
-      Delaware (Lenape):
-        text: Delaware (Lenape)
-      Dene:
-        text: Dene
-      Dene Tha' (Slavey):
-        text: Dene Tha' (Slavey)
-      Ditidaht:
-        text: Ditidaht
-      Dzawada'enuxw:
-        text: Dzawada'enuxw
-      Ehattesaht:
-        text: Ehattesaht
-      First Nations:
-        text: First Nations
-      Gitxsan:
-        text: Gitxsan
-      Gwa'sala:
-        text: Gwa'sala
-      Gwich'in:
-        text: Gwich'in
-      Haida:
-        text: Haida
-      Haisla:
-        text: Haisla
-      Halalt:
-        text: Halalt
-      Hän (Trondëk Hwëchin):
-        text: Hän (Trondëk Hwëchin)
-      Heiltsuk:
-        text: Heiltsuk
-      Hesquiaht:
-        text: Hesquiaht
-      Homalco:
-        text: Homalco
-      Huron (Wendat):
-        text: Huron (Wendat)
-      Huu-ay-aht:
-        text: Huu-ay-aht
-      Innu:
-        text: Innu
-      Interior Salish:
-        text: Interior Salish
-      Inuit:
-        text: Inuit
-      Inuvialuit:
-        text: Inuvialuit
-      Iroquois (Haudenosaunee):
-        text: Iroquois (Haudenosaunee)
-      Kaska:
-        text: Kaska
-      K'omoks:
-        text: K'omoks
-      Ktunaxa (Kutenai):
-        text: Ktunaxa (Kutenai)
-      Kwakiutl:
-        text: Kwakiutl
-      Kwakwa̱ka̱ʼwakw:
-        text: Kwakwa̱ka̱ʼwakw
-      Kyuquot/Cheklesaht:
-        text: Kyuquot/Cheklesaht
-      Laich-kwil-tach:
-        text: Laich-kwil-tach
-      Lakota:
-        text: Lakota
-      Lekwungen:
-        text: Lekwungen
-      Malahat:
-        text: Malahat
-      Maliseet:
-        text: Maliseet
-      Mamalilikulla:
-        text: Mamalilikulla
-      Métis:
-        text: Métis
-      Mi'kmaq:
-        text: Mi'kmaq
-      Mohawk:
-        text: Mohawk
-      Montagnais:
-        text: Montagnais
-      Moose Cree:
-        text: Moose Cree
-      Mowachaht/Muchalaht:
-        text: Mowachaht/Muchalaht
-      Musqueam:
-        text: Musqueam
-      Nakwaxda'xw:
-        text: Nakwaxda'xw
-      '''Namgis':
-        text: '''Namgis'
-      Naskapi:
-        text: Naskapi
-      Navajo:
-        text: Navajo
-      Nez Perce:
-        text: Nez Perce
-      Nisga'a:
-        text: Nisga'a
-      Nlaka'pamux (Thompson):
-        text: Nlaka'pamux (Thompson)
-      Nuchatlaht:
-        text: Nuchatlaht
-      Nuu-chah-nulth:
-        text: Nuu-chah-nulth
-      Nuxalk:
-        text: Nuxalk
-      Odawa:
-        text: Odawa
-      Ojibway:
-        text: Ojibway
-      Oji-Cree:
-        text: Oji-Cree
-      Okanagan (Syilx):
-        text: Okanagan (Syilx)
-      Oneida:
-        text: Oneida
-      Onondaga:
-        text: Onondaga
-      Passamaquoddy:
-        text: Passamaquoddy
-      Penelakut:
-        text: Penelakut
-      Piikani:
-        text: Piikani
-      Plains Cree:
-        text: Plains Cree
-      Potawatomi:
-        text: Potawatomi
-      Qalipu Mi'kmaq:
-        text: Qalipu Mi'kmaq
-      Quatsino:
-        text: Quatsino
-      Sahtú (North Slavey):
-        text: Sahtú (North Slavey)
-      Salish:
-        text: Salish
-      Saulteaux:
-        text: Saulteaux
-      Secwepemc (Shuswap):
-        text: Secwepemc (Shuswap)
-      Seneca:
-        text: Seneca
-      Shawnee:
-        text: Shawnee
-      Shishalh (Sechelt):
-        text: Shishalh (Sechelt)
-      Siksika:
-        text: Siksika
-      Sioux:
-        text: Sioux
-      Snuneymuxw:
-        text: Snuneymuxw
-      Squamish:
-        text: Squamish
-      St'at'imc (Lillooet):
-        text: St'at'imc (Lillooet)
-      Stó:lō:
-        text: Stó:lō
-      Stoney (Nakoda):
-        text: Stoney (Nakoda)
-      Swampy Cree:
-        text: Swampy Cree
-      Tagish:
-        text: Tagish
-      Tahltan:
-        text: Tahltan
-      Tla'amin (Sliammon):
-        text: Tla'amin (Sliammon)
-      Tla-o-qui-aht:
-        text: Tla-o-qui-aht
-      Tlatlasikwala:
-        text: Tlatlasikwala
-      Tlicho (Dogrib):
-        text: Tlicho (Dogrib)
-      Tlingit:
-        text: Tlingit
-      Tlowitsis:
-        text: Tlowitsis
-      Tsek'ene (Sekani):
-        text: Tsek'ene (Sekani)
-      Tseshaht:
-        text: Tseshaht
-      Tsimshian:
-        text: Tsimshian
-      T'Sou-ke:
-        text: T'Sou-ke
-      Tsuu T'ina (Sarcee):
-        text: Tsuu T'ina (Sarcee)
-      Tuscarora:
-        text: Tuscarora
-      Tutchone:
-        text: Tutchone
-      Ucluelet:
-        text: Ucluelet
-      Wet'suwet'en:
-        text: Wet'suwet'en
-      Woodland Cree:
-        text: Woodland Cree
-      W̱SÁNEĆ (Saanich):
-        text: W̱SÁNEĆ (Saanich)
-      Wuikinuxv:
-        text: Wuikinuxv
-      Afghan:
-        text: Afghan
-      Cuban:
-        text: Cuban
-      Japanese:
-        text: Japanese
-      Albanian:
-        text: Albanian
-      Cypriot:
-        text: Cypriot
-      Jordanian:
-        text: Jordanian
-      Algerian:
-        text: Algerian
-      Czech:
-        text: Czech
-      Kazakh:
-        text: Kazakh
-      American:
-        text: American
-      Danish:
-        text: Danish
-      Kenyan:
-        text: Kenyan
-      Angolan:
-        text: Angolan
-      Djiboutian:
-        text: Djiboutian
-      Kittitian/Nevisian:
-        text: Kittitian/Nevisian
-      Anguillan:
-        text: Anguillan
-      Dominica Islander:
-        text: Dominica Islander
-      Korean:
-        text: Korean
-      Antiguan:
-        text: Antiguan
-      Dominican:
-        text: Dominican
-      Kosovar:
-        text: Kosovar
-      Argentinian:
-        text: Argentinian
-      Dutch:
-        text: Dutch
-      Kuwaiti:
-        text: Kuwaiti
-      Armenian:
-        text: Armenian
-      Ecuadorian:
-        text: Ecuadorian
-      Kyrgyz:
-        text: Kyrgyz
-      Aruban:
-        text: Aruban
-      Egyptian:
-        text: Egyptian
-      Laotian:
-        text: Laotian
-      Australian:
-        text: Australian
-      English:
-        text: English
-      Latvian:
-        text: Latvian
-      Austrian:
-        text: Austrian
-      Eritrean:
-        text: Eritrean
-      Lebanese:
-        text: Lebanese
-      Azerbaijani:
-        text: Azerbaijani
-      Estonian:
-        text: Estonian
-      Liberian:
-        text: Liberian
-      Azorean:
-        text: Azorean
-      Ethiopian:
-        text: Ethiopian
-      Libyan:
-        text: Libyan
-      Bahamian:
-        text: Bahamian
-      Faroese:
-        text: Faroese
-      Liechtensteiner:
-        text: Liechtensteiner
-      Bahraini:
-        text: Bahraini
-      Fijian:
-        text: Fijian
-      Lithuanian:
-        text: Lithuanian
-      Bangladeshi:
-        text: Bangladeshi
-      Filipino:
-        text: Filipino
-      Luxembourger:
-        text: Luxembourger
-      Barbadian:
-        text: Barbadian
-      Finnish:
-        text: Finnish
-      Macedonian:
-        text: Macedonian
-      Belgian:
-        text: Belgian
-      French:
-        text: French
-      Malagasy:
-        text: Malagasy
-      Belizean:
-        text: Belizean
-      Gabonese:
-        text: Gabonese
-      Malawian:
-        text: Malawian
-      Beninese:
-        text: Beninese
-      Gambian:
-        text: Gambian
-      Malaysian:
-        text: Malaysian
-      Bermudian:
-        text: Bermudian
-      Georgian:
-        text: Georgian
-      Malian:
-        text: Malian
-      Bhutanese:
-        text: Bhutanese
-      German:
-        text: German
-      Maltese:
-        text: Maltese
-      Bolivian:
-        text: Bolivian
-      Ghanaian:
-        text: Ghanaian
-      Manx:
-        text: Manx
-      Bosnian:
-        text: Bosnian
-      Gibraltarian:
-        text: Gibraltarian
-      Martinican:
-        text: Martinican
-      Brazilian:
-        text: Brazilian
-      Greek:
-        text: Greek
-      Mauritanian:
-        text: Mauritanian
-      Bruneian:
-        text: Bruneian
-      Greenlandic:
-        text: Greenlandic
-      Mauritian:
-        text: Mauritian
-      Bulgarian:
-        text: Bulgarian
-      Grenadian:
-        text: Grenadian
-      Mexican:
-        text: Mexican
-      Burkinabe:
-        text: Burkinabe
-      Guadeloupean:
-        text: Guadeloupean
-      Moldovan:
-        text: Moldovan
-      Burmese:
-        text: Burmese
-      Guatemalan:
-        text: Guatemalan
-      Mongolian:
-        text: Mongolian
-      Burundian:
-        text: Burundian
-      Guinean:
-        text: Guinean
-      Montenegrin:
-        text: Montenegrin
-      Byelorussian:
-        text: Byelorussian
-      Guyanese:
-        text: Guyanese
-      Montserratan:
-        text: Montserratan
-      Cambodian:
-        text: Cambodian
-      Haitian:
-        text: Haitian
-      Moroccan:
-        text: Moroccan
-      Cameroonian:
-        text: Cameroonian
-      Honduran:
-        text: Honduran
-      Mozambican:
-        text: Mozambican
-      Canadian:
-        text: Canadian
-      Hong Konger:
-        text: Hong Konger
-      Namibian:
-        text: Namibian
-      Cape Verdean:
-        text: Cape Verdean
-      Hungarian:
-        text: Hungarian
-      Nepali:
-        text: Nepali
-      Caymanian:
-        text: Caymanian
-      Icelandic:
-        text: Icelandic
-      New Zealander:
-        text: New Zealander
-      Central African:
-        text: Central African
-      Indian (India):
-        text: Indian (India)
-      Nicaraguan:
-        text: Nicaraguan
-      Chadian:
-        text: Chadian
-      Indonesian:
-        text: Indonesian
-      Nigerian:
-        text: Nigerian
-      Chilean:
-        text: Chilean
-      Iranian:
-        text: Iranian
-      Nigerien:
-        text: Nigerien
-      Chinese:
-        text: Chinese
-      Iraqi:
-        text: Iraqi
-      Northern Irish:
-        text: Northern Irish
-      Colombian:
-        text: Colombian
-      Irish:
-        text: Irish
-      Norwegian:
-        text: Norwegian
-      Comorian:
-        text: Comorian
-      Israeli:
-        text: Israeli
-      Omani:
-        text: Omani
-      Congolese:
-        text: Congolese
-      Italian:
-        text: Italian
-      Pakistani:
-        text: Pakistani
-      Costa Rican:
-        text: Costa Rican
-      Ivorian:
-        text: Ivorian
-      Palestinian:
-        text: Palestinian
-      Croatian:
-        text: Croatian
-      Jamaican:
-        text: Jamaican
-      Panamanian:
-        text: Panamanian
-      Papua New Guinean:
-        text: Papua New Guinean
-      Paraguayan:
-        text: Paraguayan
-      Peruvian:
-        text: Peruvian
-      Polish:
-        text: Polish
-      Portuguese:
-        text: Portuguese
-      Puerto Rican:
-        text: Puerto Rican
-      Réunionnais:
-        text: Réunionnais
-      Romanian:
-        text: Romanian
-      Russian:
-        text: Russian
-      Rwandan:
-        text: Rwandan
-      Saint Helenian:
-        text: Saint Helenian
-      Salvadorean:
-        text: Salvadorean
-      Samoan:
-        text: Samoan
-      Saudi Arabian:
-        text: Saudi Arabian
-      Scottish:
-        text: Scottish
-      Senegalese:
-        text: Senegalese
-      Serbian:
-        text: Serbian
-      Seychellois:
-        text: Seychellois
-      Sierra Leonean:
-        text: Sierra Leonean
-      Singaporean:
-        text: Singaporean
-      Slovak:
-        text: Slovak
-      Slovenian:
-        text: Slovenian
-      Somali:
-        text: Somali
-      South African:
-        text: South African
-      South Sudanese:
-        text: South Sudanese
-      Spanish:
-        text: Spanish
-      Sri Lankan:
-        text: Sri Lankan
-      St. Lucian:
-        text: St. Lucian
-      Sudanese:
-        text: Sudanese
-      Surinamese:
-        text: Surinamese
-      Swazi:
-        text: Swazi
-      Swedish:
-        text: Swedish
-      Swiss:
-        text: Swiss
-      Syrian:
-        text: Syrian
-      Tahitian:
-        text: Tahitian
-      Taiwanese:
-        text: Taiwanese
-      Tajik:
-        text: Tajik
-      Tanzanian:
-        text: Tanzanian
-      Thai:
-        text: Thai
-      Togolese:
-        text: Togolese
-      Tongan:
-        text: Tongan
-      Trinidadian/Tobagonian:
-        text: Trinidadian/Tobagonian
-      Tunisian:
-        text: Tunisian
-      Turkish:
-        text: Turkish
-      Turkmen:
-        text: Turkmen
-      Ugandan:
-        text: Ugandan
-      Ukrainian:
-        text: Ukrainian
-      Uruguayan:
-        text: Uruguayan
-      Uzbek:
-        text: Uzbek
-      Venezuelan:
-        text: Venezuelan
-      Vietnamese:
-        text: Vietnamese
-      Vincentian:
-        text: Vincentian
-      Welsh:
-        text: Welsh
-      Yemeni:
-        text: Yemeni
-      Zambian:
-        text: Zambian
-      Zimbabwean:
-        text: Zimbabwean
       Acadian:
         text: Acadian
+        description: text:'Acadian'
       Afar:
         text: Afar
+        description: text:'Afar'
+      Afghan:
+        text: Afghan
+        description: text:'Afghan'
       African:
         text: African
+        description: text:'African'
       African American:
         text: African American
+        description: text:'African American'
       African Canadian:
         text: African Canadian
+        description: text:'African Canadian'
       African Caribbean:
         text: African Caribbean
+        description: text:'African Caribbean'
       African Nova Scotian:
         text: African Nova Scotian
+        description: text:'African Nova Scotian'
       Afrikaner:
         text: Afrikaner
+        description: text:'Afrikaner'
       Akan:
         text: Akan
+        description: text:'Akan'
+      Albanian:
+        text: Albanian
+        description: text:'Albanian'
       Albertan:
         text: Albertan
+        description: text:'Albertan'
+      Algerian:
+        text: Algerian
+        description: text:'Algerian'
       Alsatian:
         text: Alsatian
+        description: text:'Alsatian'
+      American:
+        text: American
+        description: text:'American'
       Amhara:
         text: Amhara
+        description: text:'Amhara'
       Amish:
         text: Amish
+        description: text:'Amish'
       Anglo-Indian:
         text: Anglo-Indian
+        description: text:'Anglo-Indian'
+      Angolan:
+        text: Angolan
+        description: text:'Angolan'
+      Anguillan:
+        text: Anguillan
+        description: text:'Anguillan'
+      Antiguan:
+        text: Antiguan
+        description: text:'Antiguan'
       Arab:
         text: Arab
-      Arawak:
-        text: Arawak
+        description: text:'Arab'
+      Argentinian:
+        text: Argentinian
+        description: text:'Argentinian'
+      Armenian:
+        text: Armenian
+        description: text:'Armenian'
+      Aruban:
+        text: Aruban
+        description: text:'Aruban'
       Ashanti:
         text: Ashanti
+        description: text:'Ashanti'
       Asian:
         text: Asian
+        description: text:'Asian'
       Assyrian:
         text: Assyrian
+        description: text:'Assyrian'
+      Australian:
+        text: Australian
+        description: text:'Australian'
+      Austrian:
+        text: Austrian
+        description: text:'Austrian'
+      Azerbaijani:
+        text: Azerbaijani
+        description: text:'Azerbaijani'
+      Azorean:
+        text: Azorean
+        description: text:'Azorean'
+      Bahamian:
+        text: Bahamian
+        description: text:'Bahamian'
+      Bahraini:
+        text: Bahraini
+        description: text:'Bahraini'
       Baloch:
         text: Baloch
+        description: text:'Baloch'
       Bambara:
         text: Bambara
+        description: text:'Bambara'
       Bamileke:
         text: Bamileke
+        description: text:'Bamileke'
+      Bangladeshi:
+        text: Bangladeshi
+        description: text:'Bangladeshi'
       Bantu:
         text: Bantu
+        description: text:'Bantu'
       Baoulé:
         text: Baoulé
+        description: text:'Baoulé'
+      Barbadian:
+        text: Barbadian
+        description: text:'Barbadian'
       Bashkir:
         text: Bashkir
+        description: text:'Bashkir'
       Basque:
         text: Basque
+        description: text:'Basque'
       Batswana:
         text: Batswana
+        description: text:'Batswana'
       Bavarian:
         text: Bavarian
+        description: text:'Bavarian'
+      Belgian:
+        text: Belgian
+        description: text:'Belgian'
+      Belizean:
+        text: Belizean
+        description: text:'Belizean'
       Bengali:
         text: Bengali
+        description: text:'Bengali'
+      Beninese:
+        text: Beninese
+        description: text:'Beninese'
       Berber:
         text: Berber
+        description: text:'Berber'
+      Bermudian:
+        text: Bermudian
+        description: text:'Bermudian'
+      Bhutanese:
+        text: Bhutanese
+        description: text:'Bhutanese'
       Black:
         text: Black
+        description: text:'Black'
       Bohemian:
         text: Bohemian
+        description: text:'Bohemian'
+      Bolivian:
+        text: Bolivian
+        description: text:'Bolivian'
       Bosniak:
         text: Bosniak
+        description: text:'Bosniak'
+      Bosnian:
+        text: Bosnian
+        description: text:'Bosnian'
+      Brazilian:
+        text: Brazilian
+        description: text:'Brazilian'
       Breton:
         text: Breton
+        description: text:'Breton'
       British:
         text: British
+        description: text:'British'
       British Columbian:
         text: British Columbian
+        description: text:'British Columbian'
+      Bruneian:
+        text: Bruneian
+        description: text:'Bruneian'
       Buddhist:
         text: Buddhist
+        description: text:'Buddhist'
+      Bulgarian:
+        text: Bulgarian
+        description: text:'Bulgarian'
+      Burkinabe:
+        text: Burkinabe
+        description: text:'Burkinabe'
+      Burmese:
+        text: Burmese
+        description: text:'Burmese'
+      Burundian:
+        text: Burundian
+        description: text:'Burundian'
+      Byelorussian:
+        text: Byelorussian
+        description: text:'Byelorussian'
+      Cambodian:
+        text: Cambodian
+        description: text:'Cambodian'
+      Cameroonian:
+        text: Cameroonian
+        description: text:'Cameroonian'
+      Canadian:
+        text: Canadian
+        description: text:'Canadian'
       Cape Bretoner:
         text: Cape Bretoner
+        description: text:'Cape Bretoner'
+      Cape Verdean:
+        text: Cape Verdean
+        description: text:'Cape Verdean'
       Carib:
         text: Carib
+        description: text:'Carib'
       Caribbean:
         text: Caribbean
+        description: text:'Caribbean'
       Catalan:
         text: Catalan
+        description: text:'Catalan'
       Caucasian (White):
         text: Caucasian (White)
+        description: text:"Caucasian (White)"
+      Caymanian:
+        text: Caymanian
+        description: text:'Caymanian'
       Celtic:
         text: Celtic
+        description: text:'Celtic'
+      Central African:
+        text: Central African
+        description: text:'Central African'
       Central American:
         text: Central American
-      Central American Indian (Indigenous):
-        text: Central American Indian (Indigenous)
+        description: text:'Central American'
       Central Asian:
         text: Central Asian
+        description: text:'Central Asian'
+      Chadian:
+        text: Chadian
+        description: text:'Chadian'
       Chaldean:
         text: Chaldean
+        description: text:'Chaldean'
       Channel Islander:
         text: Channel Islander
+        description: text:'Channel Islander'
       Chechen:
         text: Chechen
+        description: text:'Chechen'
+      Chilean:
+        text: Chilean
+        description: text:'Chilean'
       Chin:
         text: Chin
+        description: text:'Chin'
+      Chinese:
+        text: Chinese
+        description: text:'Chinese'
       Christian:
         text: Christian
+        description: text:'Christian'
       Circassian:
         text: Circassian
+        description: text:'Circassian'
+      Colombian:
+        text: Colombian
+        description: text:'Colombian'
+      Comorian:
+        text: Comorian
+        description: text:'Comorian'
+      Congolese:
+        text: Congolese
+        description: text:'Congolese'
       Coptic:
         text: Coptic
+        description: text:'Coptic'
       Cornish:
         text: Cornish
+        description: text:'Cornish'
       Corsican:
         text: Corsican
+        description: text:'Corsican'
+      Costa Rican:
+        text: Costa Rican
+        description: text:'Costa Rican'
       Creole:
         text: Creole
+        description: text:'Creole'
+      Croatian:
+        text: Croatian
+        description: text:'Croatian'
+      Cuban:
+        text: Cuban
+        description: text:'Cuban'
+      Cypriot:
+        text: Cypriot
+        description: text:'Cypriot'
+      Czech:
+        text: Czech
+        description: text:'Czech'
       Czechoslovakian:
         text: Czechoslovakian
+        description: text:'Czechoslovakian'
+      Danish:
+        text: Danish
+        description: text:'Danish'
       Dinka:
         text: Dinka
+        description: text:'Dinka'
+      Djiboutian:
+        text: Djiboutian
+        description: text:'Djiboutian'
+      Dominica Islander:
+        text: Dominica Islander
+        description: text:'Dominica Islander'
+      Dominican:
+        text: Dominican
+        description: text:'Dominican'
       Doukhobor:
         text: Doukhobor
+        description: text:'Doukhobor'
+      Dutch:
+        text: Dutch
+        description: text:'Dutch'
       East African:
         text: East African
+        description: text:'East African'
       East Asian:
         text: East Asian
+        description: text:'East Asian'
       Eastern European:
         text: Eastern European
+        description: text:'Eastern European'
+      Ecuadorian:
+        text: Ecuadorian
+        description: text:'Ecuadorian'
       Edo:
         text: Edo
+        description: text:'Edo'
+      Egyptian:
+        text: Egyptian
+        description: text:'Egyptian'
+      English:
+        text: English
+        description: text:'English'
+      Eritrean:
+        text: Eritrean
+        description: text:'Eritrean'
       Esan:
         text: Esan
+        description: text:'Esan'
+      Estonian:
+        text: Estonian
+        description: text:'Estonian'
+      Ethiopian:
+        text: Ethiopian
+        description: text:'Ethiopian'
       Eurasian:
         text: Eurasian
+        description: text:'Eurasian'
       European:
         text: European
+        description: text:'European'
       Ewe:
         text: Ewe
+        description: text:'Ewe'
       Fante:
         text: Fante
+        description: text:'Fante'
+      Faroese:
+        text: Faroese
+        description: text:'Faroese'
+      Fijian:
+        text: Fijian
+        description: text:'Fijian'
+      Filipino:
+        text: Filipino
+        description: text:'Filipino'
+      Finnish:
+        text: Finnish
+        description: text:'Finnish'
       Flemish:
         text: Flemish
+        description: text:'Flemish'
       Franco Ontarian:
         text: Franco Ontarian
+        description: text:'Franco Ontarian'
+      French:
+        text: French
+        description: text:'French'
       French Canadian:
         text: French Canadian
+        description: text:'French Canadian'
       Frisian:
         text: Frisian
+        description: text:'Frisian'
       Fulani:
         text: Fulani
+        description: text:'Fulani'
       Ga-Adangbe:
         text: Ga-Adangbe
+        description: text:'Ga-Adangbe'
+      Gabonese:
+        text: Gabonese
+        description: text:'Gabonese'
       Galician:
         text: Galician
+        description: text:'Galician'
+      Gambian:
+        text: Gambian
+        description: text:'Gambian'
       Gaspesian:
         text: Gaspesian
+        description: text:'Gaspesian'
+      Georgian:
+        text: Georgian
+        description: text:'Georgian'
+      German:
+        text: German
+        description: text:'German'
+      Ghanaian:
+        text: Ghanaian
+        description: text:'Ghanaian'
+      Gibraltarian:
+        text: Gibraltarian
+        description: text:'Gibraltarian'
       Goan:
         text: Goan
+        description: text:'Goan'
+      Greek:
+        text: Greek
+        description: text:'Greek'
       Greek Cypriot:
         text: Greek Cypriot
+        description: text:'Greek Cypriot'
+      Greenlandic:
+        text: Greenlandic
+        description: text:'Greenlandic'
+      Grenadian:
+        text: Grenadian
+        description: text:'Grenadian'
+      Guadeloupean:
+        text: Guadeloupean
+        description: text:'Guadeloupean'
+      Guatemalan:
+        text: Guatemalan
+        description: text:'Guatemalan'
+      Guinean:
+        text: Guinean
+        description: text:'Guinean'
       Gujarati:
         text: Gujarati
+        description: text:'Gujarati'
+      Guyanese:
+        text: Guyanese
+        description: text:'Guyanese'
+      Haitian:
+        text: Haitian
+        description: text:'Haitian'
       Harari:
         text: Harari
+        description: text:'Harari'
       Hausa:
         text: Hausa
-      Hawaiian:
-        text: Hawaiian
+        description: text:'Hausa'
       Hazara:
         text: Hazara
+        description: text:'Hazara'
       Hindu:
         text: Hindu
+        description: text:'Hindu'
       Hispanic:
         text: Hispanic
+        description: text:'Hispanic'
       Hmong:
         text: Hmong
+        description: text:'Hmong'
+      Honduran:
+        text: Honduran
+        description: text:'Honduran'
+      Hong Konger:
+        text: Hong Konger
+        description: text:'Hong Konger'
       Huguenot:
         text: Huguenot
+        description: text:'Huguenot'
+      Hungarian:
+        text: Hungarian
+        description: text:'Hungarian'
       Hutterite:
         text: Hutterite
+        description: text:'Hutterite'
       Hutu:
         text: Hutu
+        description: text:'Hutu'
+      Icelandic:
+        text: Icelandic
+        description: text:'Icelandic'
       Igbo:
         text: Igbo
-      Igorot:
-        text: Igorot
-      Ilocano:
-        text: Ilocano
+        description: text:'Igbo'
+      Indian (India):
+        text: Indian (India)
+        description: text:"Indian (India)"
       Indo-Caribbean:
         text: Indo-Caribbean
+        description: text:'Indo-Caribbean'
       Indo-Fijian:
         text: Indo-Fijian
+        description: text:'Indo-Fijian'
       Indo-Guyanese:
         text: Indo-Guyanese
+        description: text:'Indo-Guyanese'
+      Indonesian:
+        text: Indonesian
+        description: text:'Indonesian'
+      Iranian:
+        text: Iranian
+        description: text:'Iranian'
+      Iraqi:
+        text: Iraqi
+        description: text:'Iraqi'
+      Irish:
+        text: Irish
+        description: text:'Irish'
+      Israeli:
+        text: Israeli
+        description: text:'Israeli'
+      Italian:
+        text: Italian
+        description: text:'Italian'
+      Ivorian:
+        text: Ivorian
+        description: text:'Ivorian'
+      Jamaican:
+        text: Jamaican
+        description: text:'Jamaican'
+      Japanese:
+        text: Japanese
+        description: text:'Japanese'
       Jatt:
         text: Jatt
+        description: text:'Jatt'
       Javanese:
         text: Javanese
+        description: text:'Javanese'
       Jewish:
         text: Jewish
+        description: text:'Jewish'
+      Jordanian:
+        text: Jordanian
+        description: text:'Jordanian'
       Kabyle:
         text: Kabyle
+        description: text:'Kabyle'
       Karen:
         text: Karen
+        description: text:'Karen'
       Kashmiri:
         text: Kashmiri
+        description: text:'Kashmiri'
       Kashubian:
         text: Kashubian
+        description: text:'Kashubian'
+      Kazakh:
+        text: Kazakh
+        description: text:'Kazakh'
+      Kenyan:
+        text: Kenyan
+        description: text:'Kenyan'
       Khmer:
         text: Khmer
+        description: text:'Khmer'
       Kikuyu:
         text: Kikuyu
+        description: text:'Kikuyu'
+      Kittitian/Nevisian:
+        text: Kittitian/Nevisian
+        description: text:'Kittitian/Nevisian'
+      Korean:
+        text: Korean
+        description: text:'Korean'
+      Kosovar:
+        text: Kosovar
+        description: text:'Kosovar'
       Kurdish:
         text: Kurdish
+        description: text:'Kurdish'
+      Kuwaiti:
+        text: Kuwaiti
+        description: text:'Kuwaiti'
+      Kyrgyz:
+        text: Kyrgyz
+        description: text:'Kyrgyz'
+      Laotian:
+        text: Laotian
+        description: text:'Laotian'
       Latin American:
         text: Latin American
+        description: text:'Latin American'
+      Latvian:
+        text: Latvian
+        description: text:'Latvian'
+      Lebanese:
+        text: Lebanese
+        description: text:'Lebanese'
+      Liberian:
+        text: Liberian
+        description: text:'Liberian'
+      Libyan:
+        text: Libyan
+        description: text:'Libyan'
+      Liechtensteiner:
+        text: Liechtensteiner
+        description: text:'Liechtensteiner'
+      Lithuanian:
+        text: Lithuanian
+        description: text:'Lithuanian'
       Luba:
         text: Luba
+        description: text:'Luba'
       Luo:
         text: Luo
+        description: text:'Luo'
+      Luxembourger:
+        text: Luxembourger
+        description: text:'Luxembourger'
+      Macedonian:
+        text: Macedonian
+        description: text:'Macedonian'
       Maghrebi:
         text: Maghrebi
+        description: text:'Maghrebi'
       Maharashtrian:
         text: Maharashtrian
+        description: text:'Maharashtrian'
+      Malagasy:
+        text: Malagasy
+        description: text:'Malagasy'
+      Malawian:
+        text: Malawian
+        description: text:'Malawian'
       Malay:
         text: Malay
+        description: text:'Malay'
       Malayali:
         text: Malayali
+        description: text:'Malayali'
+      Malaysian:
+        text: Malaysian
+        description: text:'Malaysian'
+      Malian:
+        text: Malian
+        description: text:'Malian'
       Malinké:
         text: Malinké
+        description: text:'Malinké'
+      Maltese:
+        text: Maltese
+        description: text:'Maltese'
       Manitoban:
         text: Manitoban
-      Maori:
-        text: Maori
-      Mapuche:
-        text: Mapuche
+        description: text:'Manitoban'
+      Manx:
+        text: Manx
+        description: text:'Manx'
       Maroon:
         text: Maroon
-      Mayan:
-        text: Mayan
+        description: text:'Maroon'
+      Martinican:
+        text: Martinican
+        description: text:'Martinican'
+      Mauritanian:
+        text: Mauritanian
+        description: text:'Mauritanian'
+      Mauritian:
+        text: Mauritian
+        description: text:'Mauritian'
       Mennonite:
         text: Mennonite
+        description: text:'Mennonite'
+      Mexican:
+        text: Mexican
+        description: text:'Mexican'
       Middle Eastern:
         text: Middle Eastern
+        description: text:'Middle Eastern'
+      Moldovan:
+        text: Moldovan
+        description: text:'Moldovan'
+      Mongolian:
+        text: Mongolian
+        description: text:'Mongolian'
+      Montenegrin:
+        text: Montenegrin
+        description: text:'Montenegrin'
+      Montserratan:
+        text: Montserratan
+        description: text:'Montserratan'
       Moravian:
         text: Moravian
+        description: text:'Moravian'
+      Moroccan:
+        text: Moroccan
+        description: text:'Moroccan'
       Mossi:
         text: Mossi
+        description: text:'Mossi'
+      Mozambican:
+        text: Mozambican
+        description: text:'Mozambican'
       Muslim:
         text: Muslim
+        description: text:'Muslim'
+      Namibian:
+        text: Namibian
+        description: text:'Namibian'
       Ndebele:
         text: Ndebele
+        description: text:'Ndebele'
+      Nepali:
+        text: Nepali
+        description: text:'Nepali'
       New Brunswicker:
         text: New Brunswicker
+        description: text:'New Brunswicker'
+      New Zealander:
+        text: New Zealander
+        description: text:'New Zealander'
       Newfoundlander:
         text: Newfoundlander
+        description: text:'Newfoundlander'
+      Nicaraguan:
+        text: Nicaraguan
+        description: text:'Nicaraguan'
+      Nigerian:
+        text: Nigerian
+        description: text:'Nigerian'
+      Nigerien:
+        text: Nigerien
+        description: text:'Nigerien'
       Norman:
         text: Norman
+        description: text:'Norman'
       North African:
         text: North African
+        description: text:'North African'
       North American:
         text: North American
+        description: text:'North American'
       Northern European:
         text: Northern European
+        description: text:'Northern European'
+      Northern Irish:
+        text: Northern Irish
+        description: text:'Northern Irish'
+      Norwegian:
+        text: Norwegian
+        description: text:'Norwegian'
       Nova Scotian:
         text: Nova Scotian
+        description: text:'Nova Scotian'
       Nubian:
         text: Nubian
+        description: text:'Nubian'
       Oceanian:
         text: Oceanian
+        description: text:'Oceanian'
+      Omani:
+        text: Omani
+        description: text:'Omani'
       Ontarian:
         text: Ontarian
+        description: text:'Ontarian'
       Orcadian:
         text: Orcadian
+        description: text:'Orcadian'
       Oromo:
         text: Oromo
-      Pacific Islander:
-        text: Pacific Islander
+        description: text:'Oromo'
+      Pakistani:
+        text: Pakistani
+        description: text:'Pakistani'
+      Palestinian:
+        text: Palestinian
+        description: text:'Palestinian'
+      Panamanian:
+        text: Panamanian
+        description: text:'Panamanian'
+      Papua New Guinean:
+        text: Papua New Guinean
+        description: text:'Papua New Guinean'
+      Paraguayan:
+        text: Paraguayan
+        description: text:'Paraguayan'
       Pashtun:
         text: Pashtun
+        description: text:'Pashtun'
       Pennsylvania Dutch:
         text: Pennsylvania Dutch
+        description: text:'Pennsylvania Dutch'
       Persian:
         text: Persian
-      Pipil:
-        text: Pipil
+        description: text:'Persian'
+      Peruvian:
+        text: Peruvian
+        description: text:'Peruvian'
+      Polish:
+        text: Polish
+        description: text:'Polish'
       Polynesian:
         text: Polynesian
+        description: text:'Polynesian'
+      Portuguese:
+        text: Portuguese
+        description: text:'Portuguese'
       Prince Edward Islander:
         text: Prince Edward Islander
+        description: text:'Prince Edward Islander'
+      Puerto Rican:
+        text: Puerto Rican
+        description: text:'Puerto Rican'
       Punjabi:
         text: Punjabi
+        description: text:'Punjabi'
       Québécois:
         text: Québécois
-      Quechua:
-        text: Quechua
+        description: text:'Québécois'
+      Réunionnais:
+        text: Réunionnais
+        description: text:'Réunionnais'
       Rohingya:
         text: Rohingya
+        description: text:'Rohingya'
       Roma:
         text: Roma
+        description: text:'Roma'
+      Romanian:
+        text: Romanian
+        description: text:'Romanian'
+      Russian:
+        text: Russian
+        description: text:'Russian'
       Ruthenian:
         text: Ruthenian
+        description: text:'Ruthenian'
+      Rwandan:
+        text: Rwandan
+        description: text:'Rwandan'
+      Saint Helenian:
+        text: Saint Helenian
+        description: text:'Saint Helenian'
+      Salvadorean:
+        text: Salvadorean
+        description: text:'Salvadorean'
       Sami:
         text: Sami
+        description: text:'Sami'
+      Samoan:
+        text: Samoan
+        description: text:'Samoan'
       Saskatchewanian:
         text: Saskatchewanian
+        description: text:'Saskatchewanian'
+      Saudi Arabian:
+        text: Saudi Arabian
+        description: text:'Saudi Arabian'
       Scandinavian:
         text: Scandinavian
+        description: text:'Scandinavian'
+      Scottish:
+        text: Scottish
+        description: text:'Scottish'
+      Senegalese:
+        text: Senegalese
+        description: text:'Senegalese'
+      Serbian:
+        text: Serbian
+        description: text:'Serbian'
       Serer:
         text: Serer
+        description: text:'Serer'
+      Seychellois:
+        text: Seychellois
+        description: text:'Seychellois'
       Shona:
         text: Shona
+        description: text:'Shona'
       Sicilian:
         text: Sicilian
+        description: text:'Sicilian'
+      Sierra Leonean:
+        text: Sierra Leonean
+        description: text:'Sierra Leonean'
       Sikh:
         text: Sikh
+        description: text:'Sikh'
       Sindhi:
         text: Sindhi
+        description: text:'Sindhi'
+      Singaporean:
+        text: Singaporean
+        description: text:'Singaporean'
       Sinhalese:
         text: Sinhalese
+        description: text:'Sinhalese'
       Slavic:
         text: Slavic
+        description: text:'Slavic'
+      Slovak:
+        text: Slovak
+        description: text:'Slovak'
+      Slovenian:
+        text: Slovenian
+        description: text:'Slovenian'
+      Somali:
+        text: Somali
+        description: text:'Somali'
       Soninke:
         text: Soninke
+        description: text:'Soninke'
+      South African:
+        text: South African
+        description: text:'South African'
       South American:
         text: South American
-      South American Indian (Indigenous):
-        text: South American Indian (Indigenous)
+        description: text:'South American'
       South Asian:
         text: South Asian
+        description: text:'South Asian'
+      South Sudanese:
+        text: South Sudanese
+        description: text:'South Sudanese'
       Southeast Asian:
         text: Southeast Asian
+        description: text:'Southeast Asian'
       Southeast European:
         text: Southeast European
+        description: text:'Southeast European'
       Southern European:
         text: Southern European
+        description: text:'Southern European'
+      Spanish:
+        text: Spanish
+        description: text:'Spanish'
+      Sri Lankan:
+        text: Sri Lankan
+        description: text:'Sri Lankan'
+      St. Lucian:
+        text: St. Lucian
+        description: text:'St. Lucian'
+      Sudanese:
+        text: Sudanese
+        description: text:'Sudanese'
+      Surinamese:
+        text: Surinamese
+        description: text:'Surinamese'
       Swahili:
         text: Swahili
+        description: text:'Swahili'
+      Swazi:
+        text: Swazi
+        description: text:'Swazi'
+      Swedish:
+        text: Swedish
+        description: text:'Swedish'
+      Swiss:
+        text: Swiss
+        description: text:'Swiss'
+      Syrian:
+        text: Syrian
+        description: text:'Syrian'
+      Tahitian:
+        text: Tahitian
+        description: text:'Tahitian'
+      Taiwanese:
+        text: Taiwanese
+        description: text:'Taiwanese'
+      Tajik:
+        text: Tajik
+        description: text:'Tajik'
       Tamil:
         text: Tamil
+        description: text:'Tamil'
+      Tanzanian:
+        text: Tanzanian
+        description: text:'Tanzanian'
       Tatar:
         text: Tatar
+        description: text:'Tatar'
       Telugu:
         text: Telugu
+        description: text:'Telugu'
+      Thai:
+        text: Thai
+        description: text:'Thai'
       Tibetan:
         text: Tibetan
+        description: text:'Tibetan'
       Tigrian:
         text: Tigrian
+        description: text:'Tigrian'
+      Togolese:
+        text: Togolese
+        description: text:'Togolese'
+      Tongan:
+        text: Tongan
+        description: text:'Tongan'
       Transylvanian:
         text: Transylvanian
+        description: text:'Transylvanian'
+      Trinidadian/Tobagonian:
+        text: Trinidadian/Tobagonian
+        description: text:'Trinidadian/Tobagonian'
       Tswana:
         text: Tswana
+        description: text:'Tswana'
+      Tunisian:
+        text: Tunisian
+        description: text:'Tunisian'
+      Turkish:
+        text: Turkish
+        description: text:'Turkish'
       Turkish Cypriot:
         text: Turkish Cypriot
+        description: text:'Turkish Cypriot'
+      Turkmen:
+        text: Turkmen
+        description: text:'Turkmen'
       Tutsi:
         text: Tutsi
+        description: text:'Tutsi'
+      Ugandan:
+        text: Ugandan
+        description: text:'Ugandan'
+      Ukrainian:
+        text: Ukrainian
+        description: text:'Ukrainian'
       Ulster Scot:
         text: Ulster Scot
+        description: text:'Ulster Scot'
       United Empire Loyalist:
         text: United Empire Loyalist
+        description: text:'United Empire Loyalist'
+      Uruguayan:
+        text: Uruguayan
+        description: text:'Uruguayan'
       Uyghur:
         text: Uyghur
+        description: text:'Uyghur'
+      Uzbek:
+        text: Uzbek
+        description: text:'Uzbek'
+      Venezuelan:
+        text: Venezuelan
+        description: text:'Venezuelan'
+      Vietnamese:
+        text: Vietnamese
+        description: text:'Vietnamese'
+      Vincentian:
+        text: Vincentian
+        description: text:'Vincentian'
       Walloon:
         text: Walloon
+        description: text:'Walloon'
+      Welsh:
+        text: Welsh
+        description: text:'Welsh'
       West African:
         text: West African
+        description: text:'West African'
       West Asian:
         text: West Asian
+        description: text:'West Asian'
       West Indian:
         text: West Indian
+        description: text:'West Indian'
       Western European:
         text: Western European
+        description: text:'Western European'
       Wolof:
         text: Wolof
+        description: text:'Wolof'
       Xhosa:
         text: Xhosa
+        description: text:'Xhosa'
       Yazidi:
         text: Yazidi
+        description: text:'Yazidi'
+      Yemeni:
+        text: Yemeni
+        description: text:'Yemeni'
       Yoruba:
         text: Yoruba
+        description: text:'Yoruba'
       Yugoslavian:
         text: Yugoslavian
+        description: text:'Yugoslavian'
+      Zambian:
+        text: Zambian
+        description: text:'Zambian'
+      Zimbabwean:
+        text: Zimbabwean
+        description: text:'Zimbabwean'
       Zoroastrian:
         text: Zoroastrian
+        description: text:'Zoroastrian'
       Zulu:
         text: Zulu
+        description: text:'Zulu'
   gender_menu:
     name: gender_menu
     title: gender_menu
@@ -1135,8 +1236,8 @@ enums:
         text: Indigenous (First Nations, Inuk/Inuit, Métis)
       Latin American:
         text: Latin American
-      Middle Eastern or North African:
-        text: Middle Eastern or North African
+      West Asian or North African:
+        text: West Asian or North African
       South Asian:
         text: South Asian
       Southeast Asian:
@@ -2631,7 +2732,19 @@ slots:
       To include multiple values, separate values with a pipe delimiter ''|'' .
 
       [REF: Statistics Canada Departmental Standard, Ethnic or cultural origins of
-      person, April 1, 2021]'
+      person, April 1, 2021]
+
+      Disclaimer:The examples of ethnic or cultural origins are based on the 2021
+      Canadian Census example list. The response options labelled by Statistics Canada
+      as Indigenous origins were removed. Using the United Nations Permanent Forum
+      on Indigenous Issues’s statement on Indigenous identity, XX additional response
+      options were removed. These origins should not be collected or used without
+      prior engagement and meaningful partnership with the appropriate Indigenous,
+      in accordance with their respective data governance principles and approval
+      processes.
+
+      The list of response options for this field should be thoughtfully reviewed
+      in partnership with the relevant communities.'
     title: ethnicity
     notes:
     - '"PCGL guidance documents provide further detail (e.g., PCGL Reference Survey
@@ -2660,7 +2773,25 @@ slots:
       a specific gender.
 
       [REF: Statistics Canada Departmental Standard, Gender of person, October 1,
-      2021]'
+      2021]
+
+      Disclaimer:Participants who identify as Two-Spirit may voluntarily report this
+      identity through the optional free-text response field. In this context, it
+      is important to recognize that Two-Spirit is an Indigenous-specific identity
+      term that may encompass distinct understandings of gender, sexuality, spirituality,
+      and cultural roles across First Nations, Inuit, and Métis communities[1]. Recognizing
+      the cultural specificity of the term, the collection and use of such information
+      should be informed by meaningful engagement and partnership with appropriate
+      Indigenous and Two-Spirit communities, in accordance with relevant Indigenous
+      data governance principles and with respect for individual self-identification.
+      As the Pan-Canadian Genome Library central database does not hold Indigenous
+      identifying information, data collected through this question that could enable
+      such identification must not be shared with or submitted to the Pan-Canadian
+      Genome Library.
+
+      1.Harlan Pruden & Travis Salway. Meet the Methods Series: “What and who is Two-Spirit?”
+      in Health Research. Canadian Institutes of Health Research https://cihr-irsc.gc.ca/e/52214.html
+      (2020).'
     title: gender
     notes:
     - '
@@ -2691,7 +2822,15 @@ slots:
       To include multiple values, separate values with a pipe delimiter ''|'' .
 
       [REF: Statistics Canada Departmental Standard, Visible minority of person, August
-      25, 2021]'
+      25, 2021].
+
+      Disclaimer:The collection of Indigenous identity information through this question
+      should only be undertaken by projects with appropriate research ethics approval,
+      following meaningful engagement and partnership with the relevant First Nations,
+      Inuit, or Métis communities. As the Pan-Canadian Genome Library central database
+      does not hold Indigenous identity information, data collected through this question
+      that could enable such identification must not be shared or submitted to the
+      Pan-Canadian Genome Library central database.'
     title: race
     comments:
     - EDI indicator
@@ -3994,8 +4133,26 @@ slots:
     required: true
   gender_another_gender:
     name: gender_another_gender
-    description: A response which does not fall into any of the previous gender reporting
+    description: 'A response which does not fall into any of the previous gender reporting
       categories.
+
+      Disclaimer:Participants who identify as Two-Spirit may voluntarily report this
+      identity through the optional free-text response field. In this context, it
+      is important to recognize that Two-Spirit is an Indigenous-specific identity
+      term that may encompass distinct understandings of gender, sexuality, spirituality,
+      and cultural roles across First Nations, Inuit, and Métis communities[1]. Recognizing
+      the cultural specificity of the term, the collection and use of such information
+      should be informed by meaningful engagement and partnership with appropriate
+      Indigenous and Two-Spirit communities, in accordance with relevant Indigenous
+      data governance principles and with respect for individual self-identification.
+      As the Pan-Canadian Genome Library central database does not hold Indigenous
+      identifying information, data collected through this question that could enable
+      such identification must not be shared with or submitted to the Pan-Canadian
+      Genome Library.
+
+      1.Harlan Pruden & Travis Salway. Meet the Methods Series: “What and who is Two-Spirit?”
+      in Health Research. Canadian Institutes of Health Research https://cihr-irsc.gc.ca/e/52214.html
+      (2020).'
     title: gender_another_gender
     notes:
     - '
@@ -4165,8 +4322,21 @@ slots:
     required: false
   geographic_location:
     name: geographic_location
-    description: Refers to the person's current, usual place of residence, derived
+    description: 'Refers to the person''s current, usual place of residence, derived
       from the postal code at their current address of residence.
+
+      Disclaimer:Full six-character postal codes may pose a risk of re-identification,
+      particularly for Indigenous participants residing in geographically isolated
+      or sparsely populated communities. To mitigate this risk, participating projects
+      must use the Postal Code Conversion File[1] to transform postal codes prior
+      to data submission, rather than submitting full six-character postal codes directly
+      to the Pan-Canadian Genome Library central database. Further instructions on
+      the use of this tool are provided in the PCGL Guidance Document for Handling
+      Sociodemographic Data.
+
+      1.Statistics Canada, Geography Division. Postal Code Conversion File [Canada],
+      June 2024, Census of Canada 2021. Borealis https://doi.org/10.5683/SP3/IT8RET
+      (2026).'
     title: geographic_location
     notes:
     - '
@@ -5060,7 +5230,13 @@ slots:
       at home before starting school may be uniquely entered.
 
       [REF: Statistics Canada Departmental Standard, Mother tongue of person, July
-      29, 2022]'
+      29, 2022]
+
+      Disclaimer:Certain languages may identify specific First Nations, Inuit, or
+      Métis communities. The collection and use of Indigenous language information
+      should only be undertaken through meaningful engagement and partnership with
+      the appropriate Indigenous communities, in accordance with their respective
+      data governance principles.'
     title: first_language
     range: first_language_menu
   first_language_another_language:
@@ -5090,7 +5266,13 @@ slots:
       [REF: Statistics Canada Departmental Standard, Knowledge of official languages
       of person, December 4, 2015].
 
-      To include multiple values, separate values with a pipe delimiter ''|'' .'
+      To include multiple values, separate values with a pipe delimiter ''|''.
+
+      Disclaimer:Certain languages may identify specific First Nations, Inuit, or
+      Métis communities. The collection and use of Indigenous language information
+      should only be undertaken through meaningful engagement and partnership with
+      the appropriate Indigenous communities, in accordance with their respective
+      data governance principles.'
     title: knowledge_official_languages
     range: knowledge_official_language_menu
     multivalued: true
@@ -5123,7 +5305,14 @@ slots:
     range: religion_menu
   religion_free_text_input:
     name: religion_free_text_input
-    description: A response when "Religious" was selected for field "religion".
+    description: A response when "Religious" was selected for field "religion".\nDisclaimer:Certain
+      religions and/or spiritual affiliations, particularly Indigenous spiritual traditions,
+      may be closely associated with specific First Nations, Inuit, or Métis communities.
+      These response options, originally included in the 2021 Canadian Census example
+      list10, have been removed from this appendix. The collection and use of information
+      concerning Indigenous spiritual affiliations should only be undertaken through
+      meaningful engagement and partnership with the appropriate Indigenous communities,
+      in accordance with their respective data governance principles.
     title: religion_free_text_input
     range: string
   sexual_orientation:
