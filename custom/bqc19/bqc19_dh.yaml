@@ -1231,8 +1231,6 @@ enums:
         text: Black
       East Asian:
         text: East Asian
-      Indigenous (First Nations, Inuk/Inuit, Métis):
-        text: Indigenous (First Nations, Inuk/Inuit, Métis)
       Latin American:
         text: Latin American
       West Asian or North African:
@@ -2736,7 +2734,7 @@ slots:
       Disclaimer:The examples of ethnic or cultural origins are based on the 2021
       Canadian Census example list. The response options labelled by Statistics Canada
       as Indigenous origins were removed. Using the United Nations Permanent Forum
-      on Indigenous Issues’s statement on Indigenous identity, XX additional response
+      on Indigenous Issues’s statement on Indigenous identity, 12 additional response
       options were removed. These origins should not be collected or used without
       prior engagement and meaningful partnership with the appropriate Indigenous,
       in accordance with their respective data governance principles and approval
@@ -4326,16 +4324,9 @@ slots:
 
       Disclaimer:Full six-character postal codes may pose a risk of re-identification,
       particularly for Indigenous participants residing in geographically isolated
-      or sparsely populated communities. To mitigate this risk, participating projects
-      must use the Postal Code Conversion File[1] to transform postal codes prior
-      to data submission, rather than submitting full six-character postal codes directly
-      to the Pan-Canadian Genome Library central database. Further instructions on
-      the use of this tool are provided in the PCGL Guidance Document for Handling
-      Sociodemographic Data.
-
-      1.Statistics Canada, Geography Division. Postal Code Conversion File [Canada],
-      June 2024, Census of Canada 2021. Borealis https://doi.org/10.5683/SP3/IT8RET
-      (2026).'
+      or sparsely populated communities. To mitigate this risk, Postal codes or GEO
+      codes specific to an Indigenous community or to a geographic region of predominantly
+      Indigenous population should be entered as ''Missing-Unknown''.'
     title: geographic_location
     notes:
     - '
