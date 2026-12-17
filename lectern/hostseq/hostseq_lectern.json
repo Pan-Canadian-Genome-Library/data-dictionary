@@ -923,7 +923,7 @@
             }
           },
           "name": "geographic_location",
-          "description": "Refers to the person's current, usual place of residence, derived from the postal code at their current address of residence.\nDisclaimer:Full six-character postal codes may pose a risk of re-identification, particularly for Indigenous participants residing in geographically isolated or sparsely populated communities. To mitigate this risk, Postal codes or GEO codes specific to an Indigenous community or to a geographic region of predominantly Indigenous population should be entered as 'Missing-Unknown'.",
+          "description": "Refers to the person's current, usual place of residence, derived from the postal code at their current address of residence.\nDisclaimer:Full six-character postal codes may pose a risk of re-identification, particularly for Indigenous participants residing in geographically isolated or sparsely populated communities. To mitigate this risk, Postal codes or GEO codes specific to an Indigenous community or to a geographic region of predominantly Indigenous population should be entered as 'Missing - Unknown'.",
           "restrictions": {
             "required": true,
             "regex": "^[A-Za-z][0-9][A-Za-z]([0-9][A-Za-z][0-9])?$|^Missing \\- Unknown$|^Missing \\- Not collected$|^Missing \\- Not provided$|^Missing \\- Restricted access$"
@@ -1906,7 +1906,7 @@
             "displayName": "religion_free_text_input"
           },
           "name": "religion_free_text_input",
-          "description": "A response when \"Religious\" was selected for field \"religion\".\\nDisclaimer:Certain religions and/or spiritual affiliations, particularly Indigenous spiritual traditions, may be closely associated with specific First Nations, Inuit, or Métis communities. These response options, originally included in the 2021 Canadian Census example list10, have been removed from this appendix. The collection and use of information concerning Indigenous spiritual affiliations should only be undertaken through meaningful engagement and partnership with the appropriate Indigenous communities, in accordance with their respective data governance principles.",
+          "description": "A response when \"Religious\" was selected for field \"religion\".\nDisclaimer:Certain religions and/or spiritual affiliations, particularly Indigenous spiritual traditions, may be closely associated with specific First Nations, Inuit, or Métis communities. These response options, originally included in the 2021 Canadian Census example list10, have been removed from this appendix. The collection and use of information concerning Indigenous spiritual affiliations should only be undertaken through meaningful engagement and partnership with the appropriate Indigenous communities, in accordance with their respective data governance principles.",
           "valueType": "string",
           "restrictions": {
             "if": {

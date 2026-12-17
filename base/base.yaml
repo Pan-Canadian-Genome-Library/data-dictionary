@@ -61,768 +61,768 @@ enums:
     name: ethnicity_menu
     title: ethnicity_menu
     permissible_values:
-      Another Ethnic or Cultural Origin:
-        text: Another Ethnic or Cultural Origin
-      Do not know:
-        text: Do not know
-      Prefer not to answer:
-        text: Prefer not to answer
-      Missing - Not applicable:
-        text: Missing - Not applicable
-      Missing - Unknown:
-        text: Missing - Unknown
-      Missing - Not collected:
-        text: Missing - Not collected
-      Missing - Not provided:
-        text: Missing - Not provided
-      Missing - Restricted access:
-        text: Missing - Restricted access
+      'Another Ethnic or Cultural Origin':
+        text: 'Another Ethnic or Cultural Origin'
+      'Do not know':
+        text: 'Do not know'
+      'Prefer not to answer':
+        text: 'Prefer not to answer'
+      'Missing - Not applicable':
+        text: 'Missing - Not applicable'
+      'Missing - Unknown':
+        text: 'Missing - Unknown'
+      'Missing - Not collected':
+        text: 'Missing - Not collected'
+      'Missing - Not provided':
+        text: 'Missing - Not provided'
+      'Missing - Restricted access':
+        text: 'Missing - Restricted access'
       'Acadian':
-        text:'Acadian'
+        text: 'Acadian'
       'Afar':
-        text:'Afar'
+        text: 'Afar'
       'Afghan':
-        text:'Afghan'
+        text: 'Afghan'
       'African':
-        text:'African'
+        text: 'African'
       'African American':
-        text:'African American'
+        text: 'African American'
       'African Canadian':
-        text:'African Canadian'
+        text: 'African Canadian'
       'African Caribbean':
-        text:'African Caribbean'
+        text: 'African Caribbean'
       'African Nova Scotian':
-        text:'African Nova Scotian'
+        text: 'African Nova Scotian'
       'Afrikaner':
-        text:'Afrikaner'
+        text: 'Afrikaner'
       'Akan':
-        text:'Akan'
+        text: 'Akan'
       'Albanian':
-        text:'Albanian'
+        text: 'Albanian'
       'Albertan':
-        text:'Albertan'
+        text: 'Albertan'
       'Algerian':
-        text:'Algerian'
+        text: 'Algerian'
       'Alsatian':
-        text:'Alsatian'
+        text: 'Alsatian'
       'American':
-        text:'American'
+        text: 'American'
       'Amhara':
-        text:'Amhara'
+        text: 'Amhara'
       'Amish':
-        text:'Amish'
+        text: 'Amish'
       'Anglo-Indian':
-        text:'Anglo-Indian'
+        text: 'Anglo-Indian'
       'Angolan':
-        text:'Angolan'
+        text: 'Angolan'
       'Anguillan':
-        text:'Anguillan'
+        text: 'Anguillan'
       'Antiguan':
-        text:'Antiguan'
+        text: 'Antiguan'
       'Arab':
-        text:'Arab'
+        text: 'Arab'
       'Argentinian':
-        text:'Argentinian'
+        text: 'Argentinian'
       'Armenian':
-        text:'Armenian'
+        text: 'Armenian'
       'Aruban':
-        text:'Aruban'
+        text: 'Aruban'
       'Ashanti':
-        text:'Ashanti'
+        text: 'Ashanti'
       'Asian':
-        text:'Asian'
+        text: 'Asian'
       'Assyrian':
-        text:'Assyrian'
+        text: 'Assyrian'
       'Australian':
-        text:'Australian'
+        text: 'Australian'
       'Austrian':
-        text:'Austrian'
+        text: 'Austrian'
       'Azerbaijani':
-        text:'Azerbaijani'
+        text: 'Azerbaijani'
       'Azorean':
-        text:'Azorean'
+        text: 'Azorean'
       'Bahamian':
-        text:'Bahamian'
+        text: 'Bahamian'
       'Bahraini':
-        text:'Bahraini'
+        text: 'Bahraini'
       'Baloch':
-        text:'Baloch'
+        text: 'Baloch'
       'Bambara':
-        text:'Bambara'
+        text: 'Bambara'
       'Bamileke':
-        text:'Bamileke'
+        text: 'Bamileke'
       'Bangladeshi':
-        text:'Bangladeshi'
+        text: 'Bangladeshi'
       'Bantu':
-        text:'Bantu'
+        text: 'Bantu'
       'Baoulé':
-        text:'Baoulé'
+        text: 'Baoulé'
       'Barbadian':
-        text:'Barbadian'
+        text: 'Barbadian'
       'Bashkir':
-        text:'Bashkir'
+        text: 'Bashkir'
       'Basque':
-        text:'Basque'
+        text: 'Basque'
       'Batswana':
-        text:'Batswana'
+        text: 'Batswana'
       'Bavarian':
-        text:'Bavarian'
+        text: 'Bavarian'
       'Belgian':
-        text:'Belgian'
+        text: 'Belgian'
       'Belizean':
-        text:'Belizean'
+        text: 'Belizean'
       'Bengali':
-        text:'Bengali'
+        text: 'Bengali'
       'Beninese':
-        text:'Beninese'
+        text: 'Beninese'
       'Berber':
-        text:'Berber'
+        text: 'Berber'
       'Bermudian':
-        text:'Bermudian'
+        text: 'Bermudian'
       'Bhutanese':
-        text:'Bhutanese'
+        text: 'Bhutanese'
       'Black':
-        text:'Black'
+        text: 'Black'
       'Bohemian':
-        text:'Bohemian'
+        text: 'Bohemian'
       'Bolivian':
-        text:'Bolivian'
+        text: 'Bolivian'
       'Bosniak':
-        text:'Bosniak'
+        text: 'Bosniak'
       'Bosnian':
-        text:'Bosnian'
+        text: 'Bosnian'
       'Brazilian':
-        text:'Brazilian'
+        text: 'Brazilian'
       'Breton':
-        text:'Breton'
+        text: 'Breton'
       'British':
-        text:'British'
+        text: 'British'
       'British Columbian':
-        text:'British Columbian'
+        text: 'British Columbian'
       'Bruneian':
-        text:'Bruneian'
+        text: 'Bruneian'
       'Buddhist':
-        text:'Buddhist'
+        text: 'Buddhist'
       'Bulgarian':
-        text:'Bulgarian'
+        text: 'Bulgarian'
       'Burkinabe':
-        text:'Burkinabe'
+        text: 'Burkinabe'
       'Burmese':
-        text:'Burmese'
+        text: 'Burmese'
       'Burundian':
-        text:'Burundian'
+        text: 'Burundian'
       'Byelorussian':
-        text:'Byelorussian'
+        text: 'Byelorussian'
       'Cambodian':
-        text:'Cambodian'
+        text: 'Cambodian'
       'Cameroonian':
-        text:'Cameroonian'
+        text: 'Cameroonian'
       'Canadian':
-        text:'Canadian'
+        text: 'Canadian'
       'Cape Bretoner':
-        text:'Cape Bretoner'
+        text: 'Cape Bretoner'
       'Cape Verdean':
-        text:'Cape Verdean'
+        text: 'Cape Verdean'
       'Carib':
-        text:'Carib'
+        text: 'Carib'
       'Caribbean':
-        text:'Caribbean'
+        text: 'Caribbean'
       'Catalan':
-        text:'Catalan'
+        text: 'Catalan'
       "Caucasian (White)":
         text:"Caucasian (White)"
       'Caymanian':
-        text:'Caymanian'
+        text: 'Caymanian'
       'Celtic':
-        text:'Celtic'
+        text: 'Celtic'
       'Central African':
-        text:'Central African'
+        text: 'Central African'
       'Central American':
-        text:'Central American'
+        text: 'Central American'
       'Central Asian':
-        text:'Central Asian'
+        text: 'Central Asian'
       'Chadian':
-        text:'Chadian'
+        text: 'Chadian'
       'Chaldean':
-        text:'Chaldean'
+        text: 'Chaldean'
       'Channel Islander':
-        text:'Channel Islander'
+        text: 'Channel Islander'
       'Chechen':
-        text:'Chechen'
+        text: 'Chechen'
       'Chilean':
-        text:'Chilean'
+        text: 'Chilean'
       'Chin':
-        text:'Chin'
+        text: 'Chin'
       'Chinese':
-        text:'Chinese'
+        text: 'Chinese'
       'Christian':
-        text:'Christian'
+        text: 'Christian'
       'Circassian':
-        text:'Circassian'
+        text: 'Circassian'
       'Colombian':
-        text:'Colombian'
+        text: 'Colombian'
       'Comorian':
-        text:'Comorian'
+        text: 'Comorian'
       'Congolese':
-        text:'Congolese'
+        text: 'Congolese'
       'Coptic':
-        text:'Coptic'
+        text: 'Coptic'
       'Cornish':
-        text:'Cornish'
+        text: 'Cornish'
       'Corsican':
-        text:'Corsican'
+        text: 'Corsican'
       'Costa Rican':
-        text:'Costa Rican'
+        text: 'Costa Rican'
       'Creole':
-        text:'Creole'
+        text: 'Creole'
       'Croatian':
-        text:'Croatian'
+        text: 'Croatian'
       'Cuban':
-        text:'Cuban'
+        text: 'Cuban'
       'Cypriot':
-        text:'Cypriot'
+        text: 'Cypriot'
       'Czech':
-        text:'Czech'
+        text: 'Czech'
       'Czechoslovakian':
-        text:'Czechoslovakian'
+        text: 'Czechoslovakian'
       'Danish':
-        text:'Danish'
+        text: 'Danish'
       'Dinka':
-        text:'Dinka'
+        text: 'Dinka'
       'Djiboutian':
-        text:'Djiboutian'
+        text: 'Djiboutian'
       'Dominica Islander':
-        text:'Dominica Islander'
+        text: 'Dominica Islander'
       'Dominican':
-        text:'Dominican'
+        text: 'Dominican'
       'Doukhobor':
-        text:'Doukhobor'
+        text: 'Doukhobor'
       'Dutch':
-        text:'Dutch'
+        text: 'Dutch'
       'East African':
-        text:'East African'
+        text: 'East African'
       'East Asian':
-        text:'East Asian'
+        text: 'East Asian'
       'Eastern European':
-        text:'Eastern European'
+        text: 'Eastern European'
       'Ecuadorian':
-        text:'Ecuadorian'
+        text: 'Ecuadorian'
       'Edo':
-        text:'Edo'
+        text: 'Edo'
       'Egyptian':
-        text:'Egyptian'
+        text: 'Egyptian'
       'English':
-        text:'English'
+        text: 'English'
       'Eritrean':
-        text:'Eritrean'
+        text: 'Eritrean'
       'Esan':
-        text:'Esan'
+        text: 'Esan'
       'Estonian':
-        text:'Estonian'
+        text: 'Estonian'
       'Ethiopian':
-        text:'Ethiopian'
+        text: 'Ethiopian'
       'Eurasian':
-        text:'Eurasian'
+        text: 'Eurasian'
       'European':
-        text:'European'
+        text: 'European'
       'Ewe':
-        text:'Ewe'
+        text: 'Ewe'
       'Fante':
-        text:'Fante'
+        text: 'Fante'
       'Faroese':
-        text:'Faroese'
+        text: 'Faroese'
       'Fijian':
-        text:'Fijian'
+        text: 'Fijian'
       'Filipino':
-        text:'Filipino'
+        text: 'Filipino'
       'Finnish':
-        text:'Finnish'
+        text: 'Finnish'
       'Flemish':
-        text:'Flemish'
+        text: 'Flemish'
       'Franco Ontarian':
-        text:'Franco Ontarian'
+        text: 'Franco Ontarian'
       'French':
-        text:'French'
+        text: 'French'
       'French Canadian':
-        text:'French Canadian'
+        text: 'French Canadian'
       'Frisian':
-        text:'Frisian'
+        text: 'Frisian'
       'Fulani':
-        text:'Fulani'
+        text: 'Fulani'
       'Ga-Adangbe':
-        text:'Ga-Adangbe'
+        text: 'Ga-Adangbe'
       'Gabonese':
-        text:'Gabonese'
+        text: 'Gabonese'
       'Galician':
-        text:'Galician'
+        text: 'Galician'
       'Gambian':
-        text:'Gambian'
+        text: 'Gambian'
       'Gaspesian':
-        text:'Gaspesian'
+        text: 'Gaspesian'
       'Georgian':
-        text:'Georgian'
+        text: 'Georgian'
       'German':
-        text:'German'
+        text: 'German'
       'Ghanaian':
-        text:'Ghanaian'
+        text: 'Ghanaian'
       'Gibraltarian':
-        text:'Gibraltarian'
+        text: 'Gibraltarian'
       'Goan':
-        text:'Goan'
+        text: 'Goan'
       'Greek':
-        text:'Greek'
+        text: 'Greek'
       'Greek Cypriot':
-        text:'Greek Cypriot'
+        text: 'Greek Cypriot'
       'Greenlandic':
-        text:'Greenlandic'
+        text: 'Greenlandic'
       'Grenadian':
-        text:'Grenadian'
+        text: 'Grenadian'
       'Guadeloupean':
-        text:'Guadeloupean'
+        text: 'Guadeloupean'
       'Guatemalan':
-        text:'Guatemalan'
+        text: 'Guatemalan'
       'Guinean':
-        text:'Guinean'
+        text: 'Guinean'
       'Gujarati':
-        text:'Gujarati'
+        text: 'Gujarati'
       'Guyanese':
-        text:'Guyanese'
+        text: 'Guyanese'
       'Haitian':
-        text:'Haitian'
+        text: 'Haitian'
       'Harari':
-        text:'Harari'
+        text: 'Harari'
       'Hausa':
-        text:'Hausa'
+        text: 'Hausa'
       'Hazara':
-        text:'Hazara'
+        text: 'Hazara'
       'Hindu':
-        text:'Hindu'
+        text: 'Hindu'
       'Hispanic':
-        text:'Hispanic'
+        text: 'Hispanic'
       'Hmong':
-        text:'Hmong'
+        text: 'Hmong'
       'Honduran':
-        text:'Honduran'
+        text: 'Honduran'
       'Hong Konger':
-        text:'Hong Konger'
+        text: 'Hong Konger'
       'Huguenot':
-        text:'Huguenot'
+        text: 'Huguenot'
       'Hungarian':
-        text:'Hungarian'
+        text: 'Hungarian'
       'Hutterite':
-        text:'Hutterite'
+        text: 'Hutterite'
       'Hutu':
-        text:'Hutu'
+        text: 'Hutu'
       'Icelandic':
-        text:'Icelandic'
+        text: 'Icelandic'
       'Igbo':
-        text:'Igbo'
+        text: 'Igbo'
       "Indian (India)":
         text:"Indian (India)"
       'Indo-Caribbean':
-        text:'Indo-Caribbean'
+        text: 'Indo-Caribbean'
       'Indo-Fijian':
-        text:'Indo-Fijian'
+        text: 'Indo-Fijian'
       'Indo-Guyanese':
-        text:'Indo-Guyanese'
+        text: 'Indo-Guyanese'
       'Indonesian':
-        text:'Indonesian'
+        text: 'Indonesian'
       'Iranian':
-        text:'Iranian'
+        text: 'Iranian'
       'Iraqi':
-        text:'Iraqi'
+        text: 'Iraqi'
       'Irish':
-        text:'Irish'
+        text: 'Irish'
       'Israeli':
-        text:'Israeli'
+        text: 'Israeli'
       'Italian':
-        text:'Italian'
+        text: 'Italian'
       'Ivorian':
-        text:'Ivorian'
+        text: 'Ivorian'
       'Jamaican':
-        text:'Jamaican'
+        text: 'Jamaican'
       'Japanese':
-        text:'Japanese'
+        text: 'Japanese'
       'Jatt':
-        text:'Jatt'
+        text: 'Jatt'
       'Javanese':
-        text:'Javanese'
+        text: 'Javanese'
       'Jewish':
-        text:'Jewish'
+        text: 'Jewish'
       'Jordanian':
-        text:'Jordanian'
+        text: 'Jordanian'
       'Kabyle':
-        text:'Kabyle'
+        text: 'Kabyle'
       'Karen':
-        text:'Karen'
+        text: 'Karen'
       'Kashmiri':
-        text:'Kashmiri'
+        text: 'Kashmiri'
       'Kashubian':
-        text:'Kashubian'
+        text: 'Kashubian'
       'Kazakh':
-        text:'Kazakh'
+        text: 'Kazakh'
       'Kenyan':
-        text:'Kenyan'
+        text: 'Kenyan'
       'Khmer':
-        text:'Khmer'
+        text: 'Khmer'
       'Kikuyu':
-        text:'Kikuyu'
+        text: 'Kikuyu'
       'Kittitian/Nevisian':
-        text:'Kittitian/Nevisian'
+        text: 'Kittitian/Nevisian'
       'Korean':
-        text:'Korean'
+        text: 'Korean'
       'Kosovar':
-        text:'Kosovar'
+        text: 'Kosovar'
       'Kurdish':
-        text:'Kurdish'
+        text: 'Kurdish'
       'Kuwaiti':
-        text:'Kuwaiti'
+        text: 'Kuwaiti'
       'Kyrgyz':
-        text:'Kyrgyz'
+        text: 'Kyrgyz'
       'Laotian':
-        text:'Laotian'
+        text: 'Laotian'
       'Latin American':
-        text:'Latin American'
+        text: 'Latin American'
       'Latvian':
-        text:'Latvian'
+        text: 'Latvian'
       'Lebanese':
-        text:'Lebanese'
+        text: 'Lebanese'
       'Liberian':
-        text:'Liberian'
+        text: 'Liberian'
       'Libyan':
-        text:'Libyan'
+        text: 'Libyan'
       'Liechtensteiner':
-        text:'Liechtensteiner'
+        text: 'Liechtensteiner'
       'Lithuanian':
-        text:'Lithuanian'
+        text: 'Lithuanian'
       'Luba':
-        text:'Luba'
+        text: 'Luba'
       'Luo':
-        text:'Luo'
+        text: 'Luo'
       'Luxembourger':
-        text:'Luxembourger'
+        text: 'Luxembourger'
       'Macedonian':
-        text:'Macedonian'
+        text: 'Macedonian'
       'Maghrebi':
-        text:'Maghrebi'
+        text: 'Maghrebi'
       'Maharashtrian':
-        text:'Maharashtrian'
+        text: 'Maharashtrian'
       'Malagasy':
-        text:'Malagasy'
+        text: 'Malagasy'
       'Malawian':
-        text:'Malawian'
+        text: 'Malawian'
       'Malay':
-        text:'Malay'
+        text: 'Malay'
       'Malayali':
-        text:'Malayali'
+        text: 'Malayali'
       'Malaysian':
-        text:'Malaysian'
+        text: 'Malaysian'
       'Malian':
-        text:'Malian'
+        text: 'Malian'
       'Malinké':
-        text:'Malinké'
+        text: 'Malinké'
       'Maltese':
-        text:'Maltese'
+        text: 'Maltese'
       'Manitoban':
-        text:'Manitoban'
+        text: 'Manitoban'
       'Manx':
-        text:'Manx'
+        text: 'Manx'
       'Maroon':
-        text:'Maroon'
+        text: 'Maroon'
       'Martinican':
-        text:'Martinican'
+        text: 'Martinican'
       'Mauritanian':
-        text:'Mauritanian'
+        text: 'Mauritanian'
       'Mauritian':
-        text:'Mauritian'
+        text: 'Mauritian'
       'Mennonite':
-        text:'Mennonite'
+        text: 'Mennonite'
       'Mexican':
-        text:'Mexican'
+        text: 'Mexican'
       'Middle Eastern':
-        text:'Middle Eastern'
+        text: 'Middle Eastern'
       'Moldovan':
-        text:'Moldovan'
+        text: 'Moldovan'
       'Mongolian':
-        text:'Mongolian'
+        text: 'Mongolian'
       'Montenegrin':
-        text:'Montenegrin'
+        text: 'Montenegrin'
       'Montserratan':
-        text:'Montserratan'
+        text: 'Montserratan'
       'Moravian':
-        text:'Moravian'
+        text: 'Moravian'
       'Moroccan':
-        text:'Moroccan'
+        text: 'Moroccan'
       'Mossi':
-        text:'Mossi'
+        text: 'Mossi'
       'Mozambican':
-        text:'Mozambican'
+        text: 'Mozambican'
       'Muslim':
-        text:'Muslim'
+        text: 'Muslim'
       'Namibian':
-        text:'Namibian'
+        text: 'Namibian'
       'Ndebele':
-        text:'Ndebele'
+        text: 'Ndebele'
       'Nepali':
-        text:'Nepali'
+        text: 'Nepali'
       'New Brunswicker':
-        text:'New Brunswicker'
+        text: 'New Brunswicker'
       'New Zealander':
-        text:'New Zealander'
+        text: 'New Zealander'
       'Newfoundlander':
-        text:'Newfoundlander'
+        text: 'Newfoundlander'
       'Nicaraguan':
-        text:'Nicaraguan'
+        text: 'Nicaraguan'
       'Nigerian':
-        text:'Nigerian'
+        text: 'Nigerian'
       'Nigerien':
-        text:'Nigerien'
+        text: 'Nigerien'
       'Norman':
-        text:'Norman'
+        text: 'Norman'
       'North African':
-        text:'North African'
+        text: 'North African'
       'North American':
-        text:'North American'
+        text: 'North American'
       'Northern European':
-        text:'Northern European'
+        text: 'Northern European'
       'Northern Irish':
-        text:'Northern Irish'
+        text: 'Northern Irish'
       'Norwegian':
-        text:'Norwegian'
+        text: 'Norwegian'
       'Nova Scotian':
-        text:'Nova Scotian'
+        text: 'Nova Scotian'
       'Nubian':
-        text:'Nubian'
+        text: 'Nubian'
       'Oceanian':
-        text:'Oceanian'
+        text: 'Oceanian'
       'Omani':
-        text:'Omani'
+        text: 'Omani'
       'Ontarian':
-        text:'Ontarian'
+        text: 'Ontarian'
       'Orcadian':
-        text:'Orcadian'
+        text: 'Orcadian'
       'Oromo':
-        text:'Oromo'
+        text: 'Oromo'
       'Pakistani':
-        text:'Pakistani'
+        text: 'Pakistani'
       'Palestinian':
-        text:'Palestinian'
+        text: 'Palestinian'
       'Panamanian':
-        text:'Panamanian'
+        text: 'Panamanian'
       'Papua New Guinean':
-        text:'Papua New Guinean'
+        text: 'Papua New Guinean'
       'Paraguayan':
-        text:'Paraguayan'
+        text: 'Paraguayan'
       'Pashtun':
-        text:'Pashtun'
+        text: 'Pashtun'
       'Pennsylvania Dutch':
-        text:'Pennsylvania Dutch'
+        text: 'Pennsylvania Dutch'
       'Persian':
-        text:'Persian'
+        text: 'Persian'
       'Peruvian':
-        text:'Peruvian'
+        text: 'Peruvian'
       'Polish':
-        text:'Polish'
+        text: 'Polish'
       'Polynesian':
-        text:'Polynesian'
+        text: 'Polynesian'
       'Portuguese':
-        text:'Portuguese'
+        text: 'Portuguese'
       'Prince Edward Islander':
-        text:'Prince Edward Islander'
+        text: 'Prince Edward Islander'
       'Puerto Rican':
-        text:'Puerto Rican'
+        text: 'Puerto Rican'
       'Punjabi':
-        text:'Punjabi'
+        text: 'Punjabi'
       'Québécois':
-        text:'Québécois'
+        text: 'Québécois'
       'Réunionnais':
-        text:'Réunionnais'
+        text: 'Réunionnais'
       'Rohingya':
-        text:'Rohingya'
+        text: 'Rohingya'
       'Roma':
-        text:'Roma'
+        text: 'Roma'
       'Romanian':
-        text:'Romanian'
+        text: 'Romanian'
       'Russian':
-        text:'Russian'
+        text: 'Russian'
       'Ruthenian':
-        text:'Ruthenian'
+        text: 'Ruthenian'
       'Rwandan':
-        text:'Rwandan'
+        text: 'Rwandan'
       'Saint Helenian':
-        text:'Saint Helenian'
+        text: 'Saint Helenian'
       'Salvadorean':
-        text:'Salvadorean'
+        text: 'Salvadorean'
       'Sami':
-        text:'Sami'
+        text: 'Sami'
       'Samoan':
-        text:'Samoan'
+        text: 'Samoan'
       'Saskatchewanian':
-        text:'Saskatchewanian'
+        text: 'Saskatchewanian'
       'Saudi Arabian':
-        text:'Saudi Arabian'
+        text: 'Saudi Arabian'
       'Scandinavian':
-        text:'Scandinavian'
+        text: 'Scandinavian'
       'Scottish':
-        text:'Scottish'
+        text: 'Scottish'
       'Senegalese':
-        text:'Senegalese'
+        text: 'Senegalese'
       'Serbian':
-        text:'Serbian'
+        text: 'Serbian'
       'Serer':
-        text:'Serer'
+        text: 'Serer'
       'Seychellois':
-        text:'Seychellois'
+        text: 'Seychellois'
       'Shona':
-        text:'Shona'
+        text: 'Shona'
       'Sicilian':
-        text:'Sicilian'
+        text: 'Sicilian'
       'Sierra Leonean':
-        text:'Sierra Leonean'
+        text: 'Sierra Leonean'
       'Sikh':
-        text:'Sikh'
+        text: 'Sikh'
       'Sindhi':
-        text:'Sindhi'
+        text: 'Sindhi'
       'Singaporean':
-        text:'Singaporean'
+        text: 'Singaporean'
       'Sinhalese':
-        text:'Sinhalese'
+        text: 'Sinhalese'
       'Slavic':
-        text:'Slavic'
+        text: 'Slavic'
       'Slovak':
-        text:'Slovak'
+        text: 'Slovak'
       'Slovenian':
-        text:'Slovenian'
+        text: 'Slovenian'
       'Somali':
-        text:'Somali'
+        text: 'Somali'
       'Soninke':
-        text:'Soninke'
+        text: 'Soninke'
       'South African':
-        text:'South African'
+        text: 'South African'
       'South American':
-        text:'South American'
+        text: 'South American'
       'South Asian':
-        text:'South Asian'
+        text: 'South Asian'
       'South Sudanese':
-        text:'South Sudanese'
+        text: 'South Sudanese'
       'Southeast Asian':
-        text:'Southeast Asian'
+        text: 'Southeast Asian'
       'Southeast European':
-        text:'Southeast European'
+        text: 'Southeast European'
       'Southern European':
-        text:'Southern European'
+        text: 'Southern European'
       'Spanish':
-        text:'Spanish'
+        text: 'Spanish'
       'Sri Lankan':
-        text:'Sri Lankan'
+        text: 'Sri Lankan'
       'St. Lucian':
-        text:'St. Lucian'
+        text: 'St. Lucian'
       'Sudanese':
-        text:'Sudanese'
+        text: 'Sudanese'
       'Surinamese':
-        text:'Surinamese'
+        text: 'Surinamese'
       'Swahili':
-        text:'Swahili'
+        text: 'Swahili'
       'Swazi':
-        text:'Swazi'
+        text: 'Swazi'
       'Swedish':
-        text:'Swedish'
+        text: 'Swedish'
       'Swiss':
-        text:'Swiss'
+        text: 'Swiss'
       'Syrian':
-        text:'Syrian'
+        text: 'Syrian'
       'Tahitian':
-        text:'Tahitian'
+        text: 'Tahitian'
       'Taiwanese':
-        text:'Taiwanese'
+        text: 'Taiwanese'
       'Tajik':
-        text:'Tajik'
+        text: 'Tajik'
       'Tamil':
-        text:'Tamil'
+        text: 'Tamil'
       'Tanzanian':
-        text:'Tanzanian'
+        text: 'Tanzanian'
       'Tatar':
-        text:'Tatar'
+        text: 'Tatar'
       'Telugu':
-        text:'Telugu'
+        text: 'Telugu'
       'Thai':
-        text:'Thai'
+        text: 'Thai'
       'Tibetan':
-        text:'Tibetan'
+        text: 'Tibetan'
       'Tigrian':
-        text:'Tigrian'
+        text: 'Tigrian'
       'Togolese':
-        text:'Togolese'
+        text: 'Togolese'
       'Tongan':
-        text:'Tongan'
+        text: 'Tongan'
       'Transylvanian':
-        text:'Transylvanian'
+        text: 'Transylvanian'
       'Trinidadian/Tobagonian':
-        text:'Trinidadian/Tobagonian'
+        text: 'Trinidadian/Tobagonian'
       'Tswana':
-        text:'Tswana'
+        text: 'Tswana'
       'Tunisian':
-        text:'Tunisian'
+        text: 'Tunisian'
       'Turkish':
-        text:'Turkish'
+        text: 'Turkish'
       'Turkish Cypriot':
-        text:'Turkish Cypriot'
+        text: 'Turkish Cypriot'
       'Turkmen':
-        text:'Turkmen'
+        text: 'Turkmen'
       'Tutsi':
-        text:'Tutsi'
+        text: 'Tutsi'
       'Ugandan':
-        text:'Ugandan'
+        text: 'Ugandan'
       'Ukrainian':
-        text:'Ukrainian'
+        text: 'Ukrainian'
       'Ulster Scot':
-        text:'Ulster Scot'
+        text: 'Ulster Scot'
       'United Empire Loyalist':
-        text:'United Empire Loyalist'
+        text: 'United Empire Loyalist'
       'Uruguayan':
-        text:'Uruguayan'
+        text: 'Uruguayan'
       'Uyghur':
-        text:'Uyghur'
+        text: 'Uyghur'
       'Uzbek':
-        text:'Uzbek'
+        text: 'Uzbek'
       'Venezuelan':
-        text:'Venezuelan'
+        text: 'Venezuelan'
       'Vietnamese':
-        text:'Vietnamese'
+        text: 'Vietnamese'
       'Vincentian':
-        text:'Vincentian'
+        text: 'Vincentian'
       'Walloon':
-        text:'Walloon'
+        text: 'Walloon'
       'Welsh':
-        text:'Welsh'
+        text: 'Welsh'
       'West African':
-        text:'West African'
+        text: 'West African'
       'West Asian':
-        text:'West Asian'
+        text: 'West Asian'
       'West Indian':
-        text:'West Indian'
+        text: 'West Indian'
       'Western European':
-        text:'Western European'
+        text: 'Western European'
       'Wolof':
-        text:'Wolof'
+        text: 'Wolof'
       'Xhosa':
-        text:'Xhosa'
+        text: 'Xhosa'
       'Yazidi':
-        text:'Yazidi'
+        text: 'Yazidi'
       'Yemeni':
-        text:'Yemeni'
+        text: 'Yemeni'
       'Yoruba':
-        text:'Yoruba'
+        text: 'Yoruba'
       'Yugoslavian':
-        text:'Yugoslavian'
+        text: 'Yugoslavian'
       'Zambian':
-        text:'Zambian'
+        text: 'Zambian'
       'Zimbabwean':
-        text:'Zimbabwean'
+        text: 'Zimbabwean'
       'Zoroastrian':
-        text:'Zoroastrian'
+        text: 'Zoroastrian'
       'Zulu':
-        text:'Zulu'
+        text: 'Zulu'
   gender_menu:
     name: gender_menu
     title: gender_menu
@@ -3570,7 +3570,7 @@ slots:
     required: false
   geographic_location:
     name: geographic_location
-    description: "Refers to the person's current, usual place of residence, derived from the postal code at their current address of residence.\nDisclaimer:Full six-character postal codes may pose a risk of re-identification, particularly for Indigenous participants residing in geographically isolated or sparsely populated communities. To mitigate this risk, Postal codes or GEO codes specific to an Indigenous community or to a geographic region of predominantly Indigenous population should be entered as 'Missing-Unknown'."
+    description: "Refers to the person's current, usual place of residence, derived from the postal code at their current address of residence.\nDisclaimer:Full six-character postal codes may pose a risk of re-identification, particularly for Indigenous participants residing in geographically isolated or sparsely populated communities. To mitigate this risk, Postal codes or GEO codes specific to an Indigenous community or to a geographic region of predominantly Indigenous population should be entered as 'Missing - Unknown'."
     title: Geographic Location
     notes: '
 

@@ -204,7 +204,7 @@ def flattenInheritedProperties(reference_model,updated_model,mapping):
 	"""
 	for key in reference_model.classes.keys():
 		###For base import, we want every property except empty ones and name
-		print(key,mapping[key])
+		#print(key,mapping[key])
 		if mapping[key].get("base_import"):
 			#print("2 %s A" % (key),mapping[key]['base_import'])
 			tmp_model=yaml_loader.load(mapping[key]['base_import'], SchemaDefinition)
@@ -248,7 +248,7 @@ def flattenInheritedProperties(reference_model,updated_model,mapping):
 
 					available_definitions=[]
 					for z in updated_model['slots'][parent_slot]:
-						print(z,updated_model['slots'][parent_slot][z])
+						#print(z,updated_model['slots'][parent_slot][z])
 						if updated_model['slots'][parent_slot][z]==None:
 							continue
 						elif isinstance(updated_model['slots'][parent_slot][z], bool):
@@ -260,7 +260,7 @@ def flattenInheritedProperties(reference_model,updated_model,mapping):
 
 					provided_definitions=[]
 					for z in updated_model['slots'][slot_item]:
-						print(z,updated_model['slots'][slot_item][z])
+						#print(z,updated_model['slots'][slot_item][z])
 						if updated_model['slots'][slot_item][z]==None:
 							continue
 						elif isinstance(updated_model['slots'][slot_item][z], bool):

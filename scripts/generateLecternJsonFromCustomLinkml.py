@@ -126,7 +126,7 @@ def populateFieldProperties(model,lectern):
             ###DisplayName for 
             tmp['meta']['displayName']=model['slots'][slot]['title']
             tmp['name']=slot
-            tmp['description']=model['slots'][slot]['description']
+            tmp['description']=model['slots'][slot]['description'].replace("\\n","\n")
 
             if model['slots'][slot]['required']:
                 if not tmp.get('restrictions'):
