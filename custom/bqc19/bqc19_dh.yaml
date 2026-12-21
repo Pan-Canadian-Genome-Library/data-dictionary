@@ -230,7 +230,6 @@ enums:
         text: Catalan
       Caucasian (White):
         text: Caucasian (White)
-        description: text:"Caucasian (White)"
       Caymanian:
         text: Caymanian
       Celtic:
@@ -419,7 +418,6 @@ enums:
         text: Igbo
       Indian (India):
         text: Indian (India)
-        description: text:"Indian (India)"
       Indo-Caribbean:
         text: Indo-Caribbean
       Indo-Fijian:
